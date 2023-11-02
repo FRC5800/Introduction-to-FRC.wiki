@@ -1,1 +1,0 @@
-[**Anterior: Home**](https://github.com/FRC5800/Introduction-to-FRC/#)

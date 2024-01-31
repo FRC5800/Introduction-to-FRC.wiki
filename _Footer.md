@@ -1,1 +1,1 @@
-Gostou do nosso trabalho? De uma olhada no nosso [Instagram](https://www.instagram.com/frc5800/) para ficar antenado sobre nossos atividades e documentações!! _**@FRC5800**_
+Gostou do nosso trabalho? De uma olhada no nosso [Instagram](https://www.instagram.com/frc5800/) para ficar antenado sobre nossas atividades e documentações!! _**@FRC5800**_
